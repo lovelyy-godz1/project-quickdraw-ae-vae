@@ -1,0 +1,73 @@
+{
+  "dataset": "Google Quick, Draw! full/numpy_bitmap",
+  "source_url": "https://github.com/googlecreativelab/quickdraw-dataset",
+  "download_base": "https://storage.googleapis.com/quickdraw_dataset/full/numpy_bitmap/",
+  "notes": "Not the full dataset. Five selected categories. The bitmap category .npy files do NOT provide an official train/test split; the splits below are created with a fixed random seed and disjoint indices.",
+  "seed": 2026,
+  "image_shape": [
+    28,
+    28,
+    1
+  ],
+  "pixel_scaling": "uint8 0..255 -> float32 0..1",
+  "class_names": [
+    "cat",
+    "fish",
+    "bicycle",
+    "mushroom",
+    "butterfly"
+  ],
+  "per_class": {
+    "cat": {
+      "total_available_in_original_category_file": 123202,
+      "selected_for_train": 2000,
+      "selected_for_validation": 400,
+      "selected_for_test": 400,
+      "selected_total": 2800,
+      "not_used_from_category_file": 120402,
+      "source_file": "cat.npy"
+    },
+    "fish": {
+      "total_available_in_original_category_file": 134150,
+      "selected_for_train": 2000,
+      "selected_for_validation": 400,
+      "selected_for_test": 400,
+      "selected_total": 2800,
+      "not_used_from_category_file": 131350,
+      "source_file": "fish.npy"
+    },
+    "bicycle": {
+      "total_available_in_original_category_file": 126527,
+      "selected_for_train": 2000,
+      "selected_for_validation": 400,
+      "selected_for_test": 400,
+      "selected_total": 2800,
+      "not_used_from_category_file": 123727,
+      "source_file": "bicycle.npy"
+    },
+    "mushroom": {
+      "total_available_in_original_category_file": 142167,
+      "selected_for_train": 2000,
+      "selected_for_validation": 400,
+      "selected_for_test": 400,
+      "selected_total": 2800,
+      "not_used_from_category_file": 139367,
+      "source_file": "mushroom.npy"
+    },
+    "butterfly": {
+      "total_available_in_original_category_file": 117999,
+      "selected_for_train": 2000,
+      "selected_for_validation": 400,
+      "selected_for_test": 400,
+      "selected_total": 2800,
+      "not_used_from_category_file": 115199,
+      "source_file": "butterfly.npy"
+    }
+  },
+  "train_count": 10000,
+  "validation_count": 2000,
+  "test_count": 2000,
+  "selected_total": 14000,
+  "run_mode": "full",
+  "epochs_max": 15
+}
